@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kampanya Oluştur - BirlikPay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <img src="images/logo.png" alt="BirlikPay Logo" class="logo">
+            <ul class="nav-menu">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="campaigns.html">Kampanyalar</a></li>
+                <li><a href="profile.html">Profil</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="create-container">
+        <form class="create-form" id="createCampaignForm">
+            <h2>Yeni Kampanya Oluştur</h2>
+            
+            <div class="form-group">
+                <label for="title">Kampanya Başlığı:</label>
+                <input type="text" id="title" name="title" required>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Açıklama:</label>
+                <textarea id="description" name="description" rows="5" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="goal">Hedef Miktar (₺):</label>
+                <input type="number" id="goal" name="goal" min="1000" required>
+            </div>
+
+            <div class="form-group">
+                <label for="deadline">Son Tarih:</label>
+                <input type="date" id="deadline" name="deadline" required>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Kategori:</label>
+                <select id="category" name="category" required>
+                    <option value="">Kategori Seçin</option>
+                    <option value="teknoloji">Teknoloji</option>
+                    <option value="sanat">Sanat</option>
+                    <option value="egitim">Eğitim</option>
+                    <option value="spor">Spor</option>
+                    <option value="diger">Diğer</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="image">Kampanya Görseli:</label>
+                <input type="file" id="image" name="image" accept="image/*" required>
+            </div>
+
+            <button type="submit" class="btn-primary">Kampanya Oluştur</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 BirlikPay. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

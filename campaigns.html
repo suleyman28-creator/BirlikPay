@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kampanyalar - BirlikPay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <img src="images/logo.png" alt="BirlikPay Logo" class="logo">
+            <ul class="nav-menu">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="campaigns.html" class="active">Kampanyalar</a></li>
+                <li><a href="profile.html">Profil</a></li>
+                <li><a href="create.html" class="btn-login">Kampanya Oluştur</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="campaigns-container">
+        <h1>Aktif Kampanyalar</h1>
+        
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Kampanya ara...">
+            <button class="btn-search">Ara</button>
+        </div>
+
+        <div class="campaigns-grid" id="campaignsGrid">
+            <div class="campaign-card">
+                <img src="images/banner.jpg" alt="Kampanya">
+                <div class="campaign-info">
+                    <h3>Teknoloji Projesi</h3>
+                    <p>Yeni teknoloji ürünü geliştirmek için destek arıyoruz</p>
+                    <div class="campaign-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 65%;"></div>
+                        </div>
+                        <p>65% tamamlandı</p>
+                    </div>
+                    <button class="btn-secondary">Destekle</button>
+                </div>
+            </div>
+
+            <div class="campaign-card">
+                <img src="images/banner.jpg" alt="Kampanya">
+                <div class="campaign-info">
+                    <h3>Sanat Projesi</h3>
+                    <p>Alternatif sanat sergisi için bütçe ihtiyacımız var</p>
+                    <div class="campaign-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 45%;"></div>
+                        </div>
+                        <p>45% tamamlandı</p>
+                    </div>
+                    <button class="btn-secondary">Destekle</button>
+                </div>
+            </div>
+
+            <div class="campaign-card">
+                <img src="images/banner.jpg" alt="Kampanya">
+                <div class="campaign-info">
+                    <h3>Eğitim Girişimi</h3>
+                    <p>Çocuklara ücretsiz programlama dersleri vermek istiyoruz</p>
+                    <div class="campaign-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 80%;"></div>
+                        </div>
+                        <p>80% tamamlandı</p>
+                    </div>
+                    <button class="btn-secondary">Destekle</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 BirlikPay. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

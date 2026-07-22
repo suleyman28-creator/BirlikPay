@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayıt Ol - BirlikPay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <img src="images/logo.png" alt="BirlikPay Logo" class="logo">
+            <ul class="nav-menu">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="campaigns.html">Kampanyalar</a></li>
+                <li><a href="login.html" class="btn-login">Giriş Yap</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="auth-container">
+        <form class="auth-form" id="registerForm">
+            <h2>Kayıt Ol</h2>
+            
+            <div class="form-group">
+                <label for="name">Ad Soyad:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Şifre:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirm-password">Şifre Tekrar:</label>
+                <input type="password" id="confirm-password" name="confirm-password" required>
+            </div>
+
+            <button type="submit" class="btn-primary">Kayıt Ol</button>
+
+            <p class="auth-link">Zaten hesabın var mı? <a href="login.html">Giriş yap</a></p>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 BirlikPay. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

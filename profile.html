@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil - BirlikPay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <img src="images/logo.png" alt="BirlikPay Logo" class="logo">
+            <ul class="nav-menu">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="campaigns.html">Kampanyalar</a></li>
+                <li><a href="profile.html" class="active">Profil</a></li>
+                <li><a href="login.html" class="btn-login" id="logoutBtn">Çıkış Yap</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="profile-container">
+        <div class="profile-card">
+            <div class="profile-header">
+                <img src="images/logo.png" alt="Profil Fotoğrafı" class="profile-avatar">
+                <div class="profile-info">
+                    <h2 id="profileName">Adınız Soyadınız</h2>
+                    <p id="profileEmail">email@example.com</p>
+                </div>
+            </div>
+
+            <div class="profile-stats">
+                <div class="stat">
+                    <h3>5</h3>
+                    <p>Oluşturulan Kampanya</p>
+                </div>
+                <div class="stat">
+                    <h3>₺25,000</h3>
+                    <p>Toplam Bağış</p>
+                </div>
+                <div class="stat">
+                    <h3>1,234</h3>
+                    <p>Destekçi</p>
+                </div>
+            </div>
+
+            <div class="profile-section">
+                <h3>Benim Kampanyalarım</h3>
+                <div class="campaigns-list">
+                    <div class="campaign-item">
+                        <h4>İlk Kampanyam</h4>
+                        <p>Status: Aktif</p>
+                        <a href="campaigns.html" class="btn-secondary">Görüntüle</a>
+                    </div>
+                    <div class="campaign-item">
+                        <h4>İkinci Kampanyam</h4>
+                        <p>Status: Tamamlandı</p>
+                        <a href="campaigns.html" class="btn-secondary">Görüntüle</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-section">
+                <h3>Desteklediğim Kampanyalar</h3>
+                <div class="campaigns-list">
+                    <div class="campaign-item">
+                        <h4>Teknoloji Projesi</h4>
+                        <p>₺500 bağış yaptınız</p>
+                        <a href="campaigns.html" class="btn-secondary">Görüntüle</a>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-danger">Hesabı Sil</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 BirlikPay. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
